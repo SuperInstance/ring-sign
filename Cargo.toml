@@ -1,0 +1,12 @@
+[package]
+name = "ring-sign"
+version = "0.1.0"
+edition = "2021"
+description = "Ring signatures: ring formation, spontaneous anonymous group signatures, linkable variants"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/ring-sign"
+keywords = ["ring-signature", "anonymity", "cryptography", "digital-signature", "group-signature"]
+categories = ["cryptography", "algorithms"]
+readme = "README.md"
+
+[dependencies]
